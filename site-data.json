@@ -417,13 +417,9 @@
       "show_publicly": false,
       "eligibility": "Co-Regulator and Lifetime members only",
       "note": "New 10-session series (launched 2026-11-10, first session 2026-11-19), 30 min each, running alongside Capacity Builder. Gated to Co-Regulator/Lifetime members — do not surface on public free-event pages or in next_any.",
-      "next_utc": "2026-12-03T17:00:00Z",
-      "next_display": "Thursday, December 3 at 9:00 AM PT",
+      "next_utc": "2026-12-05T17:00:00Z",
+      "next_display": "Saturday, December 5 at 9:00 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-03T17:00:00Z",
-          "display": "Thursday, December 3 at 9:00 AM PT"
-        },
         {
           "utc": "2026-12-05T17:00:00Z",
           "display": "Saturday, December 5 at 9:00 AM PT"
