@@ -63,161 +63,161 @@
     "capacity_builder": {
       "name": "Capacity Builder: Self-Regulation Practice",
       "next_utc": "2026-12-11T23:00:00Z",
-      "next_display": "Friday, December 11 at 3:00 PM PT",
+      "next_display": "Friday, December 11 at 3:00 PM PT",
       "upcoming": [
         {
           "utc": "2026-12-11T23:00:00Z",
-          "display": "Friday, December 11 at 3:00 PM PT"
+          "display": "Friday, December 11 at 3:00 PM PT"
         },
         {
           "utc": "2026-12-14T17:00:00Z",
-          "display": "Monday, December 14 at 9:00 AM PT"
+          "display": "Monday, December 14 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-28T17:00:00Z",
-          "display": "Monday, December 28 at 9:00 AM PT"
+          "display": "Monday, December 28 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-08T23:00:00Z",
-          "display": "Friday, January 8 at 3:00 PM PT"
+          "display": "Friday, January 8 at 3:00 PM PT"
         },
         {
           "utc": "2027-01-11T17:00:00Z",
-          "display": "Monday, January 11 at 9:00 AM PT"
+          "display": "Monday, January 11 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-22T23:00:00Z",
-          "display": "Friday, January 22 at 3:00 PM PT"
+          "display": "Friday, January 22 at 3:00 PM PT"
         },
         {
           "utc": "2027-01-25T17:00:00Z",
-          "display": "Monday, January 25 at 9:00 AM PT"
+          "display": "Monday, January 25 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-05T23:00:00Z",
-          "display": "Friday, February 5 at 3:00 PM PT"
+          "display": "Friday, February 5 at 3:00 PM PT"
         },
         {
           "utc": "2027-02-08T17:00:00Z",
-          "display": "Monday, February 8 at 9:00 AM PT"
+          "display": "Monday, February 8 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-19T23:00:00Z",
-          "display": "Friday, February 19 at 3:00 PM PT"
+          "display": "Friday, February 19 at 3:00 PM PT"
         },
         {
           "utc": "2027-02-22T17:00:00Z",
-          "display": "Monday, February 22 at 9:00 AM PT"
+          "display": "Monday, February 22 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-05T23:00:00Z",
-          "display": "Friday, March 5 at 3:00 PM PT"
+          "display": "Friday, March 5 at 3:00 PM PT"
         },
         {
           "utc": "2027-03-08T17:00:00Z",
-          "display": "Monday, March 8 at 9:00 AM PT"
+          "display": "Monday, March 8 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-22T16:00:00Z",
-          "display": "Monday, March 22 at 9:00 AM PT"
+          "display": "Monday, March 22 at 9:00 AM PT"
         }
       ]
     },
     "mindful_moment": {
       "name": "Mindful Moment",
       "next_utc": "2026-12-09T17:00:00Z",
-      "next_display": "Wednesday, December 9 at 9:00 AM PT",
+      "next_display": "Wednesday, December 9 at 9:00 AM PT",
       "upcoming": [
         {
           "utc": "2026-12-09T17:00:00Z",
-          "display": "Wednesday, December 9 at 9:00 AM PT"
+          "display": "Wednesday, December 9 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-16T17:00:00Z",
-          "display": "Wednesday, December 16 at 9:00 AM PT"
+          "display": "Wednesday, December 16 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-23T17:00:00Z",
-          "display": "Wednesday, December 23 at 9:00 AM PT"
+          "display": "Wednesday, December 23 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-30T17:00:00Z",
-          "display": "Wednesday, December 30 at 9:00 AM PT"
+          "display": "Wednesday, December 30 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-06T17:00:00Z",
-          "display": "Wednesday, January 6 at 9:00 AM PT"
+          "display": "Wednesday, January 6 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-13T17:00:00Z",
-          "display": "Wednesday, January 13 at 9:00 AM PT"
+          "display": "Wednesday, January 13 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-20T17:00:00Z",
-          "display": "Wednesday, January 20 at 9:00 AM PT"
+          "display": "Wednesday, January 20 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-27T17:00:00Z",
-          "display": "Wednesday, January 27 at 9:00 AM PT"
+          "display": "Wednesday, January 27 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-03T17:00:00Z",
-          "display": "Wednesday, February 3 at 9:00 AM PT"
+          "display": "Wednesday, February 3 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-10T17:00:00Z",
-          "display": "Wednesday, February 10 at 9:00 AM PT"
+          "display": "Wednesday, February 10 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-17T17:00:00Z",
-          "display": "Wednesday, February 17 at 9:00 AM PT"
+          "display": "Wednesday, February 17 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-24T17:00:00Z",
-          "display": "Wednesday, February 24 at 9:00 AM PT"
+          "display": "Wednesday, February 24 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-03T17:00:00Z",
-          "display": "Wednesday, March 3 at 9:00 AM PT"
+          "display": "Wednesday, March 3 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-10T17:00:00Z",
-          "display": "Wednesday, March 10 at 9:00 AM PT"
+          "display": "Wednesday, March 10 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-17T16:00:00Z",
-          "display": "Wednesday, March 17 at 9:00 AM PT"
+          "display": "Wednesday, March 17 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-24T16:00:00Z",
-          "display": "Wednesday, March 24 at 9:00 AM PT"
+          "display": "Wednesday, March 24 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-31T16:00:00Z",
-          "display": "Wednesday, March 31 at 9:00 AM PT"
+          "display": "Wednesday, March 31 at 9:00 AM PT"
         }
       ]
     },
     "qa": {
       "name": "Q&A",
       "next_utc": "2026-12-14T18:30:00Z",
-      "next_display": "Monday, December 14 at 10:30 AM PT",
+      "next_display": "Monday, December 14 at 10:30 AM PT",
       "upcoming": [
         {
           "utc": "2026-12-14T18:30:00Z",
-          "display": "Monday, December 14 at 10:30 AM PT"
+          "display": "Monday, December 14 at 10:30 AM PT"
         },
         {
           "utc": "2027-01-11T18:30:00Z",
-          "display": "Monday, January 11 at 10:30 AM PT"
+          "display": "Monday, January 11 at 10:30 AM PT"
         },
         {
           "utc": "2027-02-08T18:30:00Z",
-          "display": "Monday, February 8 at 10:30 AM PT"
+          "display": "Monday, February 8 at 10:30 AM PT"
         },
         {
           "utc": "2027-03-08T18:30:00Z",
-          "display": "Monday, March 8 at 10:30 AM PT"
+          "display": "Monday, March 8 at 10:30 AM PT"
         }
       ]
     },
@@ -225,182 +225,182 @@
       "label": "Mindful Moment",
       "series": "mindful_moment",
       "next_utc": "2026-12-09T17:00:00Z",
-      "next_display": "Wednesday, December 9 at 9:00 AM PT",
-      "display_full": "Mindful Moment: Wednesday, December 9 at 9:00 AM PT",
+      "next_display": "Wednesday, December 9 at 9:00 AM PT",
+      "display_full": "Mindful Moment: Wednesday, December 9 at 9:00 AM PT",
       "upcoming": [
         {
           "utc": "2026-12-09T17:00:00Z",
-          "display": "Wednesday, December 9 at 9:00 AM PT",
+          "display": "Wednesday, December 9 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2026-12-11T23:00:00Z",
-          "display": "Friday, December 11 at 3:00 PM PT",
+          "display": "Friday, December 11 at 3:00 PM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2026-12-14T17:00:00Z",
-          "display": "Monday, December 14 at 9:00 AM PT",
+          "display": "Monday, December 14 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2026-12-14T18:30:00Z",
-          "display": "Monday, December 14 at 10:30 AM PT",
+          "display": "Monday, December 14 at 10:30 AM PT",
           "label": "Q&A"
         },
         {
           "utc": "2026-12-16T17:00:00Z",
-          "display": "Wednesday, December 16 at 9:00 AM PT",
+          "display": "Wednesday, December 16 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2026-12-23T17:00:00Z",
-          "display": "Wednesday, December 23 at 9:00 AM PT",
+          "display": "Wednesday, December 23 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2026-12-28T17:00:00Z",
-          "display": "Monday, December 28 at 9:00 AM PT",
+          "display": "Monday, December 28 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2026-12-30T17:00:00Z",
-          "display": "Wednesday, December 30 at 9:00 AM PT",
+          "display": "Wednesday, December 30 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-01-06T17:00:00Z",
-          "display": "Wednesday, January 6 at 9:00 AM PT",
+          "display": "Wednesday, January 6 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-01-08T23:00:00Z",
-          "display": "Friday, January 8 at 3:00 PM PT",
+          "display": "Friday, January 8 at 3:00 PM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-01-11T17:00:00Z",
-          "display": "Monday, January 11 at 9:00 AM PT",
+          "display": "Monday, January 11 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-01-11T18:30:00Z",
-          "display": "Monday, January 11 at 10:30 AM PT",
+          "display": "Monday, January 11 at 10:30 AM PT",
           "label": "Q&A"
         },
         {
           "utc": "2027-01-13T17:00:00Z",
-          "display": "Wednesday, January 13 at 9:00 AM PT",
+          "display": "Wednesday, January 13 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-01-20T17:00:00Z",
-          "display": "Wednesday, January 20 at 9:00 AM PT",
+          "display": "Wednesday, January 20 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-01-22T23:00:00Z",
-          "display": "Friday, January 22 at 3:00 PM PT",
+          "display": "Friday, January 22 at 3:00 PM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-01-25T17:00:00Z",
-          "display": "Monday, January 25 at 9:00 AM PT",
+          "display": "Monday, January 25 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-01-27T17:00:00Z",
-          "display": "Wednesday, January 27 at 9:00 AM PT",
+          "display": "Wednesday, January 27 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-02-03T17:00:00Z",
-          "display": "Wednesday, February 3 at 9:00 AM PT",
+          "display": "Wednesday, February 3 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-02-05T23:00:00Z",
-          "display": "Friday, February 5 at 3:00 PM PT",
+          "display": "Friday, February 5 at 3:00 PM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-02-08T17:00:00Z",
-          "display": "Monday, February 8 at 9:00 AM PT",
+          "display": "Monday, February 8 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-02-08T18:30:00Z",
-          "display": "Monday, February 8 at 10:30 AM PT",
+          "display": "Monday, February 8 at 10:30 AM PT",
           "label": "Q&A"
         },
         {
           "utc": "2027-02-10T17:00:00Z",
-          "display": "Wednesday, February 10 at 9:00 AM PT",
+          "display": "Wednesday, February 10 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-02-17T17:00:00Z",
-          "display": "Wednesday, February 17 at 9:00 AM PT",
+          "display": "Wednesday, February 17 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-02-19T23:00:00Z",
-          "display": "Friday, February 19 at 3:00 PM PT",
+          "display": "Friday, February 19 at 3:00 PM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-02-22T17:00:00Z",
-          "display": "Monday, February 22 at 9:00 AM PT",
+          "display": "Monday, February 22 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-02-24T17:00:00Z",
-          "display": "Wednesday, February 24 at 9:00 AM PT",
+          "display": "Wednesday, February 24 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-03-03T17:00:00Z",
-          "display": "Wednesday, March 3 at 9:00 AM PT",
+          "display": "Wednesday, March 3 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-03-05T23:00:00Z",
-          "display": "Friday, March 5 at 3:00 PM PT",
+          "display": "Friday, March 5 at 3:00 PM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-03-08T17:00:00Z",
-          "display": "Monday, March 8 at 9:00 AM PT",
+          "display": "Monday, March 8 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-03-08T18:30:00Z",
-          "display": "Monday, March 8 at 10:30 AM PT",
+          "display": "Monday, March 8 at 10:30 AM PT",
           "label": "Q&A"
         },
         {
           "utc": "2027-03-10T17:00:00Z",
-          "display": "Wednesday, March 10 at 9:00 AM PT",
+          "display": "Wednesday, March 10 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-03-17T16:00:00Z",
-          "display": "Wednesday, March 17 at 9:00 AM PT",
+          "display": "Wednesday, March 17 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-03-22T16:00:00Z",
-          "display": "Monday, March 22 at 9:00 AM PT",
+          "display": "Monday, March 22 at 9:00 AM PT",
           "label": "Capacity Builder"
         },
         {
           "utc": "2027-03-24T16:00:00Z",
-          "display": "Wednesday, March 24 at 9:00 AM PT",
+          "display": "Wednesday, March 24 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
           "utc": "2027-03-31T16:00:00Z",
-          "display": "Wednesday, March 31 at 9:00 AM PT",
+          "display": "Wednesday, March 31 at 9:00 AM PT",
           "label": "Mindful Moment"
         }
       ]
@@ -418,43 +418,43 @@
       "eligibility": "Co-Regulator and Lifetime members only",
       "note": "New 10-session series (launched 2026-11-10, first session 2026-11-19), 30 min each, running alongside Capacity Builder. Gated to Co-Regulator/Lifetime members — do not surface on public free-event pages or in next_any.",
       "next_utc": "2026-12-03T17:00:00Z",
-      "next_display": "Thursday, December 3 at 9:00 AM PT",
+      "next_display": "Thursday, December 3 at 9:00 AM PT",
       "upcoming": [
         {
           "utc": "2026-12-03T17:00:00Z",
-          "display": "Thursday, December 3 at 9:00 AM PT"
+          "display": "Thursday, December 3 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-05T17:00:00Z",
-          "display": "Saturday, December 5 at 9:00 AM PT"
+          "display": "Saturday, December 5 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-17T17:00:00Z",
-          "display": "Thursday, December 17 at 9:00 AM PT"
+          "display": "Thursday, December 17 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-02T17:00:00Z",
-          "display": "Saturday, January 2 at 9:00 AM PT"
+          "display": "Saturday, January 2 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-14T17:00:00Z",
-          "display": "Thursday, January 14 at 9:00 AM PT"
+          "display": "Thursday, January 14 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-28T17:00:00Z",
-          "display": "Thursday, January 28 at 9:00 AM PT"
+          "display": "Thursday, January 28 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-06T17:00:00Z",
-          "display": "Saturday, February 6 at 9:00 AM PT"
+          "display": "Saturday, February 6 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-11T17:00:00Z",
-          "display": "Thursday, February 11 at 9:00 AM PT"
+          "display": "Thursday, February 11 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-25T17:00:00Z",
-          "display": "Thursday, February 25 at 9:00 AM PT"
+          "display": "Thursday, February 25 at 9:00 AM PT"
         }
       ]
     }
