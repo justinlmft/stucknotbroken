@@ -218,6 +218,10 @@
         {
           "utc": "2027-03-08T18:30:00Z",
           "display": "Monday, March 8 at 10:30 AM PT"
+        },
+        {
+          "utc": "2027-04-12T17:30:00Z",
+          "display": "Monday, April 12 at 10:30 AM PT"
         }
       ]
     },
@@ -402,6 +406,11 @@
           "utc": "2027-03-31T16:00:00Z",
           "display": "Wednesday, March 31 at 9:00 AM PT",
           "label": "Mindful Moment"
+        },
+        {
+          "utc": "2027-04-12T17:30:00Z",
+          "display": "Monday, April 12 at 10:30 AM PT",
+          "label": "Q&A"
         }
       ]
     },
