@@ -125,12 +125,12 @@
     },
     "mindful_moment": {
       "name": "Mindful Moment",
-      "next_utc": "2026-12-16T16:30:00Z",
-      "next_display": "Wednesday, December 16 at 8:30 AM PT",
+      "next_utc": "2026-12-15T17:00:00Z",
+      "next_display": "Tuesday, December 15 at 9:00 AM PT",
       "upcoming": [
         {
-          "utc": "2026-12-16T16:30:00Z",
-          "display": "Wednesday, December 16 at 8:30 AM PT"
+          "utc": "2026-12-15T17:00:00Z",
+          "display": "Tuesday, December 15 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-23T17:00:00Z",
@@ -244,8 +244,8 @@
           "label": "Q&A"
         },
         {
-          "utc": "2026-12-16T16:30:00Z",
-          "display": "Wednesday, December 16 at 8:30 AM PT",
+          "utc": "2026-12-15T17:00:00Z",
+          "display": "Tuesday, December 15 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
@@ -423,6 +423,10 @@
         {
           "utc": "2026-12-17T17:00:00Z",
           "display": "Thursday, December 17 at 9:00 AM PT"
+        },
+        {
+          "utc": "2026-12-31T17:00:00Z",
+          "display": "Thursday, December 31 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-02T17:00:00Z",
