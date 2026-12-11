@@ -2,8 +2,8 @@
   "_meta": {
     "purpose": "Single source for repeated values (prices + next live-event dates) on Stuck Not Broken Circle pages. Pages keep the real value baked into the HTML as a static fallback and only overwrite it from this file if the live fetch succeeds, so nothing ever shows blank and SEO/body copy is unaffected.",
     "raw_url": "https://raw.githubusercontent.com/justinlmft/stucknotbroken/main/site-data.json",
-    "updated": "2026-12-10",
-    "updated_by": "site-data-sync (2026-12-10): event dates from the app's schedule (public.live_schedule on prod). Canceled and host-only events left out. Prices untouched.",
+    "updated": "2026-12-11",
+    "updated_by": "site-data-sync (2026-12-11): event dates from the app's schedule (public.live_schedule on prod). Canceled and host-only events left out. Prices untouched.",
     "cohort_rule": "Once a cohort has started it is locked: show_publicly=false and its dates are not surfaced on public pages until the next cohort opens.",
     "events_note": "utc = UTC ISO-8601 (source of truth); display = America/Los_Angeles. Sourced from the Stuck Not Broken app's schedule (public.live_schedule), refreshed hourly by the site-data-sync function. Circle is no longer a source (2026-12-03). mindful_reflection is members-only: not in next_any and not for public pages.",
     "prices_note": "2026-11-30 (Justin): Co-Regulator is now $24/mo or $240/yr, sold in the SNB app (Circle $39 checkout turned off 2026-11-29). Self-Regulator is $12/mo ($108/yr offered at app checkout), see prices.app.self_reg. Co-Regulator cap still 100. Tier names members see: Free, Self-Regulator, Co-Regulator. Lifetime is still not advertised. Source: snb-business Projects/Get more sales/CIRCLE-TO-APP-PRICING.md. Prices are hand-managed; the scheduled refresh must never rewrite this block.",
@@ -62,13 +62,9 @@
   "events": {
     "capacity_builder": {
       "name": "Capacity Builder: Self-Regulation Practice",
-      "next_utc": "2026-12-11T23:00:00Z",
-      "next_display": "Friday, December 11 at 3:00 PM PT",
+      "next_utc": "2026-12-14T17:00:00Z",
+      "next_display": "Monday, December 14 at 9:00 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-11T23:00:00Z",
-          "display": "Friday, December 11 at 3:00 PM PT"
-        },
         {
           "utc": "2026-12-14T17:00:00Z",
           "display": "Monday, December 14 at 9:00 AM PT"
@@ -224,15 +220,10 @@
     "next_any": {
       "label": "Capacity Builder",
       "series": "capacity_builder",
-      "next_utc": "2026-12-11T23:00:00Z",
-      "next_display": "Friday, December 11 at 3:00 PM PT",
-      "display_full": "Capacity Builder: Friday, December 11 at 3:00 PM PT",
+      "next_utc": "2026-12-14T17:00:00Z",
+      "next_display": "Monday, December 14 at 9:00 AM PT",
+      "display_full": "Capacity Builder: Monday, December 14 at 9:00 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-11T23:00:00Z",
-          "display": "Friday, December 11 at 3:00 PM PT",
-          "label": "Capacity Builder"
-        },
         {
           "utc": "2026-12-14T17:00:00Z",
           "display": "Monday, December 14 at 9:00 AM PT",
