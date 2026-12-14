@@ -62,13 +62,9 @@
   "events": {
     "capacity_builder": {
       "name": "Capacity Builder: Self-Regulation Practice",
-      "next_utc": "2026-12-14T17:00:00Z",
-      "next_display": "Monday, December 14 at 9:00 AM PT",
+      "next_utc": "2026-12-28T17:00:00Z",
+      "next_display": "Monday, December 28 at 9:00 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-14T17:00:00Z",
-          "display": "Monday, December 14 at 9:00 AM PT"
-        },
         {
           "utc": "2026-12-28T17:00:00Z",
           "display": "Monday, December 28 at 9:00 AM PT"
@@ -222,17 +218,12 @@
       ]
     },
     "next_any": {
-      "label": "Capacity Builder",
-      "series": "capacity_builder",
-      "next_utc": "2026-12-14T17:00:00Z",
-      "next_display": "Monday, December 14 at 9:00 AM PT",
-      "display_full": "Capacity Builder: Monday, December 14 at 9:00 AM PT",
+      "label": "Q&A",
+      "series": "qa",
+      "next_utc": "2026-12-14T18:30:00Z",
+      "next_display": "Monday, December 14 at 10:30 AM PT",
+      "display_full": "Q&A: Monday, December 14 at 10:30 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-14T17:00:00Z",
-          "display": "Monday, December 14 at 9:00 AM PT",
-          "label": "Capacity Builder"
-        },
         {
           "utc": "2026-12-14T18:30:00Z",
           "display": "Monday, December 14 at 10:30 AM PT",
