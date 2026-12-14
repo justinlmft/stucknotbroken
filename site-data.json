@@ -192,13 +192,9 @@
     },
     "qa": {
       "name": "Q&A",
-      "next_utc": "2026-12-14T18:30:00Z",
-      "next_display": "Monday, December 14 at 10:30 AM PT",
+      "next_utc": "2027-01-11T18:30:00Z",
+      "next_display": "Monday, January 11 at 10:30 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-14T18:30:00Z",
-          "display": "Monday, December 14 at 10:30 AM PT"
-        },
         {
           "utc": "2027-01-11T18:30:00Z",
           "display": "Monday, January 11 at 10:30 AM PT"
@@ -218,17 +214,12 @@
       ]
     },
     "next_any": {
-      "label": "Q&A",
-      "series": "qa",
-      "next_utc": "2026-12-14T18:30:00Z",
-      "next_display": "Monday, December 14 at 10:30 AM PT",
-      "display_full": "Q&A: Monday, December 14 at 10:30 AM PT",
+      "label": "Mindful Moment",
+      "series": "mindful_moment",
+      "next_utc": "2026-12-15T17:00:00Z",
+      "next_display": "Tuesday, December 15 at 9:00 AM PT",
+      "display_full": "Mindful Moment: Tuesday, December 15 at 9:00 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-14T18:30:00Z",
-          "display": "Monday, December 14 at 10:30 AM PT",
-          "label": "Q&A"
-        },
         {
           "utc": "2026-12-15T17:00:00Z",
           "display": "Tuesday, December 15 at 9:00 AM PT",
