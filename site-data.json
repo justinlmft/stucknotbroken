@@ -117,16 +117,16 @@
     },
     "mindful_moment": {
       "name": "Mindful Moment",
-      "next_utc": "2026-12-15T17:00:00Z",
-      "next_display": "Tuesday, December 15 at 9:00 AM PT",
+      "next_utc": "2026-12-16T17:00:00Z",
+      "next_display": "Wednesday, December 16 at 9:00 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-15T17:00:00Z",
-          "display": "Tuesday, December 15 at 9:00 AM PT"
-        },
         {
           "utc": "2026-12-16T17:00:00Z",
           "display": "Wednesday, December 16 at 9:00 AM PT"
+        },
+        {
+          "utc": "2026-12-18T17:00:00Z",
+          "display": "Friday, December 18 at 9:00 AM PT"
         },
         {
           "utc": "2026-12-23T17:00:00Z",
@@ -216,18 +216,18 @@
     "next_any": {
       "label": "Mindful Moment",
       "series": "mindful_moment",
-      "next_utc": "2026-12-15T17:00:00Z",
-      "next_display": "Tuesday, December 15 at 9:00 AM PT",
-      "display_full": "Mindful Moment: Tuesday, December 15 at 9:00 AM PT",
+      "next_utc": "2026-12-16T17:00:00Z",
+      "next_display": "Wednesday, December 16 at 9:00 AM PT",
+      "display_full": "Mindful Moment: Wednesday, December 16 at 9:00 AM PT",
       "upcoming": [
-        {
-          "utc": "2026-12-15T17:00:00Z",
-          "display": "Tuesday, December 15 at 9:00 AM PT",
-          "label": "Mindful Moment"
-        },
         {
           "utc": "2026-12-16T17:00:00Z",
           "display": "Wednesday, December 16 at 9:00 AM PT",
+          "label": "Mindful Moment"
+        },
+        {
+          "utc": "2026-12-18T17:00:00Z",
+          "display": "Friday, December 18 at 9:00 AM PT",
           "label": "Mindful Moment"
         },
         {
