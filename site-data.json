@@ -61,7 +61,7 @@
   },
   "events": {
     "capacity_builder": {
-      "name": "Capacity Builder: Self-Regulation Practice",
+      "name": "Skills Practice",
       "next_utc": "2026-12-28T17:00:00Z",
       "next_display": "Monday, December 28 at 9:00 AM PT",
       "upcoming": [
@@ -229,7 +229,7 @@
         {
           "utc": "2026-12-28T17:00:00Z",
           "display": "Monday, December 28 at 9:00 AM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2026-12-30T17:00:00Z",
@@ -244,12 +244,12 @@
         {
           "utc": "2027-01-08T23:00:00Z",
           "display": "Friday, January 8 at 3:00 PM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-01-11T17:00:00Z",
           "display": "Monday, January 11 at 9:00 AM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-01-11T18:30:00Z",
@@ -269,12 +269,12 @@
         {
           "utc": "2027-01-22T23:00:00Z",
           "display": "Friday, January 22 at 3:00 PM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-01-25T17:00:00Z",
           "display": "Monday, January 25 at 9:00 AM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-01-27T17:00:00Z",
@@ -289,12 +289,12 @@
         {
           "utc": "2027-02-05T23:00:00Z",
           "display": "Friday, February 5 at 3:00 PM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-02-08T17:00:00Z",
           "display": "Monday, February 8 at 9:00 AM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-02-08T18:30:00Z",
@@ -314,12 +314,12 @@
         {
           "utc": "2027-02-19T23:00:00Z",
           "display": "Friday, February 19 at 3:00 PM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-02-22T17:00:00Z",
           "display": "Monday, February 22 at 9:00 AM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-02-24T17:00:00Z",
@@ -334,12 +334,12 @@
         {
           "utc": "2027-03-05T23:00:00Z",
           "display": "Friday, March 5 at 3:00 PM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-03-08T17:00:00Z",
           "display": "Monday, March 8 at 9:00 AM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-03-08T18:30:00Z",
@@ -359,7 +359,7 @@
         {
           "utc": "2027-03-22T16:00:00Z",
           "display": "Monday, March 22 at 9:00 AM PT",
-          "label": "Capacity Builder"
+          "label": "Skills Practice"
         },
         {
           "utc": "2027-03-24T16:00:00Z",
