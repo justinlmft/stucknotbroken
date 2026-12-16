@@ -137,48 +137,24 @@
           "display": "Wednesday, January 6 at 9:00 AM PT"
         },
         {
-          "utc": "2027-01-13T17:00:00Z",
-          "display": "Wednesday, January 13 at 9:00 AM PT"
-        },
-        {
           "utc": "2027-01-20T17:00:00Z",
           "display": "Wednesday, January 20 at 9:00 AM PT"
-        },
-        {
-          "utc": "2027-01-27T17:00:00Z",
-          "display": "Wednesday, January 27 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-03T17:00:00Z",
           "display": "Wednesday, February 3 at 9:00 AM PT"
         },
         {
-          "utc": "2027-02-10T17:00:00Z",
-          "display": "Wednesday, February 10 at 9:00 AM PT"
-        },
-        {
           "utc": "2027-02-17T17:00:00Z",
           "display": "Wednesday, February 17 at 9:00 AM PT"
-        },
-        {
-          "utc": "2027-02-24T17:00:00Z",
-          "display": "Wednesday, February 24 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-03T17:00:00Z",
           "display": "Wednesday, March 3 at 9:00 AM PT"
         },
         {
-          "utc": "2027-03-10T17:00:00Z",
-          "display": "Wednesday, March 10 at 9:00 AM PT"
-        },
-        {
           "utc": "2027-03-17T16:00:00Z",
           "display": "Wednesday, March 17 at 9:00 AM PT"
-        },
-        {
-          "utc": "2027-03-24T16:00:00Z",
-          "display": "Wednesday, March 24 at 9:00 AM PT"
         },
         {
           "utc": "2027-03-31T16:00:00Z",
@@ -257,11 +233,6 @@
           "label": "Q&A"
         },
         {
-          "utc": "2027-01-13T17:00:00Z",
-          "display": "Wednesday, January 13 at 9:00 AM PT",
-          "label": "Mindful Moment"
-        },
-        {
           "utc": "2027-01-20T17:00:00Z",
           "display": "Wednesday, January 20 at 9:00 AM PT",
           "label": "Mindful Moment"
@@ -275,11 +246,6 @@
           "utc": "2027-01-25T17:00:00Z",
           "display": "Monday, January 25 at 9:00 AM PT",
           "label": "Skills Practice"
-        },
-        {
-          "utc": "2027-01-27T17:00:00Z",
-          "display": "Wednesday, January 27 at 9:00 AM PT",
-          "label": "Mindful Moment"
         },
         {
           "utc": "2027-02-03T17:00:00Z",
@@ -302,11 +268,6 @@
           "label": "Q&A"
         },
         {
-          "utc": "2027-02-10T17:00:00Z",
-          "display": "Wednesday, February 10 at 9:00 AM PT",
-          "label": "Mindful Moment"
-        },
-        {
           "utc": "2027-02-17T17:00:00Z",
           "display": "Wednesday, February 17 at 9:00 AM PT",
           "label": "Mindful Moment"
@@ -320,11 +281,6 @@
           "utc": "2027-02-22T17:00:00Z",
           "display": "Monday, February 22 at 9:00 AM PT",
           "label": "Skills Practice"
-        },
-        {
-          "utc": "2027-02-24T17:00:00Z",
-          "display": "Wednesday, February 24 at 9:00 AM PT",
-          "label": "Mindful Moment"
         },
         {
           "utc": "2027-03-03T17:00:00Z",
@@ -347,11 +303,6 @@
           "label": "Q&A"
         },
         {
-          "utc": "2027-03-10T17:00:00Z",
-          "display": "Wednesday, March 10 at 9:00 AM PT",
-          "label": "Mindful Moment"
-        },
-        {
           "utc": "2027-03-17T16:00:00Z",
           "display": "Wednesday, March 17 at 9:00 AM PT",
           "label": "Mindful Moment"
@@ -360,11 +311,6 @@
           "utc": "2027-03-22T16:00:00Z",
           "display": "Monday, March 22 at 9:00 AM PT",
           "label": "Skills Practice"
-        },
-        {
-          "utc": "2027-03-24T16:00:00Z",
-          "display": "Wednesday, March 24 at 9:00 AM PT",
-          "label": "Mindful Moment"
         },
         {
           "utc": "2027-03-31T16:00:00Z",
@@ -402,28 +348,44 @@
           "display": "Thursday, December 31 at 9:00 AM PT"
         },
         {
-          "utc": "2027-01-02T17:00:00Z",
-          "display": "Saturday, January 2 at 9:00 AM PT"
+          "utc": "2027-01-13T17:00:00Z",
+          "display": "Wednesday, January 13 at 9:00 AM PT"
         },
         {
           "utc": "2027-01-14T17:00:00Z",
           "display": "Thursday, January 14 at 9:00 AM PT"
         },
         {
+          "utc": "2027-01-27T17:00:00Z",
+          "display": "Wednesday, January 27 at 9:00 AM PT"
+        },
+        {
           "utc": "2027-01-28T17:00:00Z",
           "display": "Thursday, January 28 at 9:00 AM PT"
         },
         {
-          "utc": "2027-02-06T17:00:00Z",
-          "display": "Saturday, February 6 at 9:00 AM PT"
+          "utc": "2027-02-10T17:00:00Z",
+          "display": "Wednesday, February 10 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-11T17:00:00Z",
           "display": "Thursday, February 11 at 9:00 AM PT"
         },
         {
+          "utc": "2027-02-24T17:00:00Z",
+          "display": "Wednesday, February 24 at 9:00 AM PT"
+        },
+        {
           "utc": "2027-02-25T17:00:00Z",
           "display": "Thursday, February 25 at 9:00 AM PT"
+        },
+        {
+          "utc": "2027-03-10T17:00:00Z",
+          "display": "Wednesday, March 10 at 9:00 AM PT"
+        },
+        {
+          "utc": "2027-03-24T16:00:00Z",
+          "display": "Wednesday, March 24 at 9:00 AM PT"
         }
       ]
     }
