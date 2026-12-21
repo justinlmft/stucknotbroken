@@ -137,16 +137,8 @@
           "display": "Wednesday, January 20 at 9:00 AM PT"
         },
         {
-          "utc": "2027-01-27T17:00:00Z",
-          "display": "Wednesday, January 27 at 9:00 AM PT"
-        },
-        {
           "utc": "2027-02-03T17:00:00Z",
           "display": "Wednesday, February 3 at 9:00 AM PT"
-        },
-        {
-          "utc": "2027-02-10T17:00:00Z",
-          "display": "Wednesday, February 10 at 9:00 AM PT"
         },
         {
           "utc": "2027-02-17T17:00:00Z",
@@ -247,11 +239,6 @@
           "label": "Skills Practice"
         },
         {
-          "utc": "2027-01-27T17:00:00Z",
-          "display": "Wednesday, January 27 at 9:00 AM PT",
-          "label": "Mindful Moment"
-        },
-        {
           "utc": "2027-02-03T17:00:00Z",
           "display": "Wednesday, February 3 at 9:00 AM PT",
           "label": "Mindful Moment"
@@ -270,11 +257,6 @@
           "utc": "2027-02-08T18:30:00Z",
           "display": "Monday, February 8 at 10:30 AM PT",
           "label": "Q&A"
-        },
-        {
-          "utc": "2027-02-10T17:00:00Z",
-          "display": "Wednesday, February 10 at 9:00 AM PT",
-          "label": "Mindful Moment"
         },
         {
           "utc": "2027-02-17T17:00:00Z",
